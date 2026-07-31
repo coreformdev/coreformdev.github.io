@@ -6,7 +6,7 @@ import { useLanguage } from "@/components/language-provider"
 import type { Dictionary } from "@/lib/i18n"
 
 const projects = [
-  { index: "01", nameKey: "website", tags: ["Next.js", "Web"] },
+  { index: "01", name: "TINT TERRA", tags: ["Vite", "JS", "Web"], href: "/cases/tinterra/" },
   { index: "02", nameKey: "webApp", tags: ["React", "App"] },
   { index: "03", nameKey: "telegramBot", tags: ["Telegram", "Bot"] },
   { index: "04", nameKey: "telegramMiniApp", tags: ["Mini App", "TS"] },
@@ -14,8 +14,10 @@ const projects = [
   { index: "06", nameKey: "automation", tags: ["Automation", "API"] },
 ] as const satisfies ReadonlyArray<{
   index: string
-  nameKey: keyof Dictionary["projects"]["names"]
+  name?: string
+  nameKey?: keyof Dictionary["projects"]["names"]
   tags: string[]
+  href?: string
 }>
 
 function ProjectRow({
@@ -23,11 +25,15 @@ function ProjectRow({
   name,
   tags,
   comingSoon,
+  openCase,
+  href,
 }: {
   index: string
   name: string
   tags: string[]
   comingSoon: string
+  openCase: string
+  href?: string
 }) {
   const canvasRef = useRef<PixelCanvasHandle>(null)
 
@@ -63,15 +69,30 @@ function ProjectRow({
           </div>
         </div>
 
-        <button
-          type="button"
-          disabled
-          aria-label={comingSoon}
-          className="flex w-full items-center justify-between gap-3 rounded-full border border-border bg-background/60 px-5 py-2.5 font-mono text-xs uppercase tracking-[0.15em] text-muted-foreground opacity-70 backdrop-blur-sm md:w-auto"
-        >
-          {comingSoon}
-          <span aria-hidden="true">↗</span>
-        </button>
+        {href ? (
+          <a
+            href={href}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`${openCase}: ${name}`}
+            className="flex w-full items-center justify-between gap-3 rounded-full border border-border bg-background/60 px-5 py-2.5 font-mono text-xs uppercase tracking-[0.15em] text-foreground backdrop-blur-sm transition-colors hover:border-foreground/40 hover:bg-foreground hover:text-background md:w-auto"
+          >
+            {openCase}
+            <span aria-hidden="true" className="transition-transform group-hover:translate-x-0.5">
+              ↗
+            </span>
+          </a>
+        ) : (
+          <button
+            type="button"
+            disabled
+            aria-label={comingSoon}
+            className="flex w-full items-center justify-between gap-3 rounded-full border border-border bg-background/60 px-5 py-2.5 font-mono text-xs uppercase tracking-[0.15em] text-muted-foreground opacity-70 backdrop-blur-sm md:w-auto"
+          >
+            {comingSoon}
+            <span aria-hidden="true">↗</span>
+          </button>
+        )}
       </div>
     </div>
   )
@@ -99,9 +120,11 @@ export function ProjectsSection() {
             <ProjectRow
               key={project.index}
               index={project.index}
-              name={t.projects.names[project.nameKey]}
+              name={"name" in project ? project.name : t.projects.names[project.nameKey]}
               tags={project.tags}
               comingSoon={t.projects.comingSoon}
+              openCase={t.projects.openCase}
+              href={"href" in project ? project.href : undefined}
             />
           ))}
         </div>

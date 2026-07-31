@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#102f24" />
+  <meta name="description" content="TINT TERRA — премиальные краски для интерьеров, фасадов, потолков и мебели. Цвета, вдохновлённые природой и путешествиями." />
+  <title>TINT TERRA — Мир красок в ваших руках</title>
+  <script>
+    (() => {
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      const cleanUrl = window.location.pathname + window.location.search;
+      if (window.location.hash) history.replaceState(null, '', cleanUrl);
+      const resetPagePosition = () => window.scrollTo(0, 0);
+      resetPagePosition();
+      window.addEventListener('pageshow', resetPagePosition);
+      window.addEventListener('load', resetPagePosition, { once: true });
+      window.addEventListener('beforeunload', resetPagePosition);
+    })();
+  </script>
+  <link rel="icon" href="/cases/tinterra/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/cases/tinterra/assets/css/styles.css" />
+</head>
+<body class="preload-lock">
+  <div class="preloader" aria-hidden="true" data-preloader>
+    <div class="preloader__inner">
+      <div class="preloader__brand" aria-label="TINT TERRA">
+        <img src="/cases/tinterra/assets/images/tint-terra-logo.svg" alt="TINT TERRA" />
+      </div>
+      <div class="preloader__anniversary" aria-label="25 лет в цвете">
+        <strong>25</strong>
+        <span>лет в цвете</span>
+      </div>
+      <div class="preloader__meter" aria-hidden="true">
+        <svg class="preloader__mountain" viewBox="0 0 520 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="preloader__track" d="M18 90C42 88 61 82 84 70C98 63 109 49 125 45C143 40 158 52 175 58C193 65 205 41 224 34C242 28 253 52 270 62C286 72 301 73 318 67C333 61 341 41 356 32C372 22 388 31 402 43C416 54 425 50 439 39C452 29 468 34 483 46C490 52 496 58 502 62" pathLength="100" />
+          <path class="preloader__progress-line" d="M18 90C42 88 61 82 84 70C98 63 109 49 125 45C143 40 158 52 175 58C193 65 205 41 224 34C242 28 253 52 270 62C286 72 301 73 318 67C333 61 341 41 356 32C372 22 388 31 402 43C416 54 425 50 439 39C452 29 468 34 483 46C490 52 496 58 502 62" pathLength="100" />
+        </svg>
+        <div class="preloader__status">
+          <span>ЗАГРУЗКА</span>
+          <b data-preloader-value>0%</b>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="page-progress" aria-hidden="true"><span></span></div>
+
+  <header class="topbar" data-topbar>
+    <a class="topbar__action topbar__action--left" href="#products"><span>КОЛЛЕКЦИИ</span><svg class="ui-arrow-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <button class="brand-mark" type="button" data-scroll-top aria-label="Вернуться к первому экрану">
+      <img src="/cases/tinterra/assets/images/tint-terra-logo.svg" alt="TINT TERRA" />
+    </button>
+    <button class="topbar__action topbar__action--right menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+      <span>МЕНЮ</span>
+      <span class="menu-toggle__lines" aria-hidden="true"><i></i><i></i></span>
+    </button>
+  </header>
+
+  <aside class="menu-panel" id="site-menu" aria-hidden="true">
+    <button class="menu-panel__bg" type="button" aria-label="Закрыть меню"></button>
+    <button class="menu-panel__close" type="button" aria-label="Закрыть меню"><span class="menu-panel__close-label">ЗАКРЫТЬ</span><span class="menu-panel__close-icon" aria-hidden="true">×</span></button>
+    <nav class="menu-panel__nav" aria-label="Основная навигация">
+      <a href="#story"><small>01</small><span>ФИЛОСОФИЯ ЦВЕТА</span></a>
+      <a href="#coordinates"><small>02</small><span>ЦВЕТА С КООРДИНАТАМИ</span></a>
+      <a href="#products"><small>03</small><span>КРАСКИ VERTICE</span></a>
+      <a href="#interiors"><small>04</small><span>ИНТЕРЬЕРЫ</span></a>
+      <a href="#contact"><small>05</small><span>КОНТАКТЫ</span></a>
+    </nav>
+    <div class="menu-panel__meta">
+      <span>25 лет в цвете</span>
+      <span>стены · потолки · фасады · мебель</span>
+    </div>
+  </aside>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__sticky">
+        <div class="hero__media" aria-hidden="true">
+          <img src="/cases/tinterra/assets/images/hero-rest.webp" alt="" />
+        </div>
+        <div class="hero__veil" aria-hidden="true"></div>
+        <div class="hero__orb hero__orb--one" aria-hidden="true"></div>
+        <div class="hero__orb hero__orb--two" aria-hidden="true"></div>
+
+        <div class="hero__content">
+          <p class="eyebrow hero__eyebrow">ПРЕМИАЛЬНЫЕ КРАСКИ · С 2001 ГОДА</p>
+          <h1 id="hero-title" class="hero__title">
+            <span class="hero__title-main">МИР КРАСОК</span>
+            <span class="hero__title-accent"><em>В ВАШИХ&nbsp;РУКАХ</em></span>
+          </h1>
+          <p class="hero__subtitle">ЦВЕТА, ВДОХНОВЛЁННЫЕ ПУТЕШЕСТВИЯМИ</p>
+        </div>
+
+        <div class="hero__coordinates" aria-label="Координаты места вдохновения">
+          <span>46°33′25″ N</span>
+          <span>11°43′12″ E</span>
+        </div>
+
+        <div class="hero__anniversary" aria-label="25 лет бренду">
+          <strong>25</strong>
+          <span>лет<br />в цвете</span>
+        </div>
+
+        <figure class="hero-expedition" aria-label="Экспедиция TINT TERRA">
+          <div class="hero-expedition__image">
+            <img src="/cases/tinterra/assets/images/journey-peak.jpg" alt="Путешественник смотрит на горный пейзаж" />
+          </div>
+          <figcaption>
+            <span>ЭКСПЕДИЦИЯ №25</span>
+            <b><span class="hero-expedition__caption-line">ЦВЕТ НАЧИНАЕТСЯ</span><span class="hero-expedition__caption-line">С ВПЕЧАТЛЕНИЙ</span></b>
+          </figcaption>
+        </figure>
+
+        <a class="scroll-cue" href="#story" aria-label="Листать дальше">
+          <span>ЛИСТАЙТЕ, ЧТОБЫ ИССЛЕДОВАТЬ</span><i></i>
+        </a>
+      </div>
+    </section>
+
+    <section class="manifest" id="story">
+      <div class="manifest__heading">
+        <p class="eyebrow reveal manifest-reveal manifest-reveal--eyebrow" style="--manifest-delay:.06s">ЦВЕТ НАЧИНАЕТСЯ С ВПЕЧАТЛЕНИЯ</p>
+        <h2 class="reveal manifest-reveal manifest-reveal--title" style="--manifest-delay:.16s">За 25 лет мы научились видеть палитру там, <span class="manifest__where">где</span> другие видят <em>просто пейзаж</em></h2>
+        <div class="manifest-stack reveal manifest-reveal manifest-reveal--card" style="--manifest-delay:.30s" aria-label="Путешествия как источник оттенков">
+          <figure class="manifest-card manifest-card--main">
+            <div class="manifest-card__image">
+              <img src="/cases/tinterra/assets/images/manifest-polaroid.jpg" alt="Девушка сидит на травяном склоне и смотрит на горы" />
+            </div>
+            <figcaption>
+              <span>ЭКСПЕДИЦИЯ №02</span>
+              <b>ПУТЕШЕСТВИЕ<br />КАК ПАЛИТРА</b>
+            </figcaption>
+          </figure>
+          <figure class="manifest-card manifest-card--companion">
+            <div class="manifest-card__image">
+              <img src="/cases/tinterra/assets/images/manifest-polaroid-3.jpg" alt="Путешественники на закате среди полевых цветов" />
+            </div>
+            <figcaption>
+              <span>ЭКСПЕДИЦИЯ №04</span>
+              <b>НАБЛЮДЕНИЯ<br />В ПУТИ</b>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="manifest__grid manifest-line">
+        <div class="manifest__number">
+          <strong class="reveal manifest-reveal manifest-reveal--number" style="--manifest-delay:.34s">25</strong>
+          <span class="reveal manifest-reveal manifest-reveal--label" style="--manifest-delay:.44s">ЛЕТ СОЗДАЁМ ПОКРЫТИЯ<br />ДЛЯ ЧАСТНЫХ И ОБЩЕСТВЕННЫХ ПРОСТРАНСТВ</span>
+        </div>
+        <div class="manifest__text">
+          <p class="reveal manifest-reveal manifest-reveal--copy" style="--manifest-delay:.38s">В холодной глубине горного озера, в тени хвойного леса, на фасадах старых городов и в мягком свете дома.<br />Эти наблюдения становятся красками TINT TERRA — сложными, живыми и точными.</p>
+          <div class="manifest__stats">
+            <div class="reveal manifest-reveal manifest-reveal--stat" style="--manifest-delay:.50s"><b>04</b><span>НАПРАВЛЕНИЯ — СТЕНЫ, ПОТОЛКИ, ФАСАДЫ, МЕБЕЛЬ</span></div>
+            <div class="reveal manifest-reveal manifest-reveal--stat" style="--manifest-delay:.58s"><b>∞</b><span>ВОЗМОЖНОСТЕЙ ВЫРАЗИТЬ ХАРАКТЕР ПРОСТРАНСТВА ЦВЕТОМ</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-panels" aria-label="Источники вдохновения">
+      <article class="story-card story-card--mountains">
+        <div class="story-card__media parallax-layer" data-parallax="0.08">
+          <video class="story-card__video" autoplay muted loop playsinline preload="auto" poster="assets/images/journey-wide.jpg" aria-hidden="true">
+            <source src="/cases/tinterra/assets/video/mountain-depth.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="story-card__shade"></div>
+        <div class="story-card__copy reveal">
+          <small>01 · ПРИРОДА</small>
+          <h3>Глубина,<br /><em>найденная в горах.</em></h3>
+          <p class="story-card__description story-card__description--landscape">Сложные зелёные, дымчатые серые и холодные синие оттенки с той же многослойностью, что и настоящий ландшафт.</p>
+        </div>
+      </article>
+      <article class="story-card story-card--architecture">
+        <div class="story-card__media parallax-layer" data-parallax="0.07"><img src="/cases/tinterra/assets/images/interior-dark.jpg" alt="Тёмный архитектурный интерьер" /></div>
+        <div class="story-card__shade"></div>
+        <div class="story-card__copy reveal">
+          <small>02 · АРХИТЕКТУРА</small>
+          <h3>Поверхность,<br /><em>которая держит свет.</em></h3>
+          <p>Матовый финиш подчёркивает объём, детали и ритм пространства<br class="story-card__desktop-break" /> — не споря с архитектурой.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="coordinates" id="coordinates">
+      <div class="coordinates__intro reveal">
+        <p class="eyebrow section-kicker-reference">ПРИВЕЗЕНО ИЗ ПУТЕШЕСТВИЙ</p>
+        <h2>Цвета, у которых<br />есть <em>координаты.</em></h2>
+        <p>Каждый оттенок можно представить как место.<br />Выберите цвет — и пейзаж в полароиде изменит настроение.</p>
+      </div>
+
+      <div class="coordinates__experience">
+        <div class="coordinates__stage reveal">
+          <div class="landscape-frame" aria-hidden="true">
+            <img src="/cases/tinterra/assets/images/coordinate-lake-violet.jpg" alt="" data-landscape-image style="filter: saturate(.94) hue-rotate(5deg) brightness(.88) contrast(.98);" />
+            <span class="landscape-frame__wash" data-color-wash style="background: #4b426f;"></span>
+          </div>
+          <figure class="polaroid" data-polaroid>
+            <div class="polaroid__picture">
+              <img src="/cases/tinterra/assets/images/coordinate-lake-violet.jpg" alt="Озеро Сайма в мягком вечернем свете" data-polaroid-image style="filter: saturate(.94) hue-rotate(5deg) brightness(.88) contrast(.98);" />
+              <span class="polaroid__wash" data-polaroid-wash style="background: #4b426f;"></span>
+            </div>
+            <figcaption>
+              <span data-place>ОЗЕРО САЙМА / ФИНЛЯНДИЯ</span>
+              <img class="palette-polaroid__flag" data-flag src="/cases/tinterra/assets/images/flags/fi.svg" alt="Флаг Финляндии" />
+              <small data-coordinates>61.214° N · 28.770° E</small>
+            </figcaption>
+          </figure>
+          <div class="coordinates__caption">
+            <span>КОЛЛЕКЦИЯ / TINT TERRA PROFESSIONAL</span>
+            <b data-color-name>ГЛУБИНА ОЗЕРА</b>
+          </div>
+        </div>
+
+        <aside class="palette-switcher reveal" aria-label="Выбор оттенка">
+          <div class="palette-switcher__head">
+            <span>12 КООРДИНАТ ЦВЕТА</span>
+            <div><b data-palette-code>RAL 5022</b><small data-palette-name>ГЛУБИНА ОЗЕРА</small></div>
+          </div>
+          <div class="palette-switcher__grid" role="group" aria-label="Выбор оттенка">
+            <button class="palette-switcher__item is-active" type="button" aria-pressed="true" data-code="RAL 5022" data-color="#4b426f" data-filter="saturate(.94) hue-rotate(5deg) brightness(.88) contrast(.98)" data-place="ОЗЕРО САЙМА / ФИНЛЯНДИЯ" data-flag="assets/images/flags/fi.svg" data-flag-alt="Флаг Финляндии" data-coordinates="61.214° N · 28.770° E" data-name="ГЛУБИНА ОЗЕРА" data-image="assets/images/coordinate-lake-violet.jpg" data-image-alt="Purple sunset over Lake Saimaa with pine shoreline and reflection">
+              <i style="--swatch:#292343"></i><span>RAL 5022<small>Глубина озера</small></span>
+            </button>
+            <button class="palette-switcher__item" type="button" aria-pressed="false" data-code="RAL 6009" data-color="#173f32" data-filter="brightness(.92) saturate(.88) contrast(.96)" data-place="ВАЛЬ-ГАРДЕНА, АЛЬПЫ / ИТАЛИЯ" data-flag="assets/images/flags/it.svg" data-flag-alt="Флаг Италии" data-coordinates="46.557° N · 11.720° E" data-name="ХВОЙНАЯ ТЕНЬ" data-image="assets/images/coordinate-conifer.jpg" data-image-alt="Шляпа путешественника на фоне хвойных гор">
+              <i style="--swatch:#173f32"></i><span>RAL 6009<small>Хвойная тень</small></span>
+            </button>
+            <button class="palette-switcher__item" type="button" aria-pressed="false" data-code="RAL 3005" data-color="#6c3941" data-filter="sepia(.12) saturate(1.02) brightness(.92) contrast(.98)" data-place="СИЕНА / ИТАЛИЯ" data-flag="assets/images/flags/it.svg" data-flag-alt="Флаг Италии" data-coordinates="43.318° N · 11.331° E" data-name="СИЕНСКИЙ СУМРАК" data-image="assets/images/coordinate-siena-dusk.jpg" data-image-alt="Горный пейзаж в сиенских закатных оттенках">
+              <i style="--swatch:#6c3941"></i><span>RAL 3005<small>Сиенский сумрак</small></span>
+            </button>
+            <button class="palette-switcher__item" type="button" aria-pressed="false" data-code="RAL 7024" data-color="#45494e" data-filter="none" data-place="ПЛЯЖ ТЕНЕРИФЕ / ИСПАНИЯ" data-flag="assets/images/flags/es.svg" data-flag-alt="Флаг Испании" data-coordinates="28.240° N · 16.841° W" data-name="ГРАФИТОВЫЙ ВЕЧЕР" data-image="assets/images/coordinate-warm-stone.jpg" data-image-alt="ГРАФИТОВЫЙ ВЕЧЕР на пляже Тенерифе">
+              <i style="--swatch:#45494e"></i><span>RAL 7024<small>ГРАФИТОВЫЙ ВЕЧЕР</small></span>
+            </button>
+            <button class="palette-switcher__item" type="button" aria-pressed="false" data-code="RAL 6013" data-color="#7b874f" data-filter="sepia(.12) saturate(.98) hue-rotate(28deg) brightness(.88) contrast(.96)" data-place="ДОЛОМИТОВЫЕ АЛЬПЫ / ИТАЛИЯ" data-flag="assets/images/flags/it.svg" data-flag-alt="Флаг Италии" data-coordinates="46.540° N · 11.870° E" data-name="АЛЬПИЙСКИЙ МОХ" data-image="assets/images/coordinate-alpine-moss.jpg" data-image-alt="Зелёная альпийская долина с горной дорогой">
+              <i style="--swatch:#8da34f"></i><span>RAL 6013<small>Альпийский мох</small></span>
+            </button>
+            <button class="palette-switcher__item" type="button" aria-pressed="false" data-code="RAL 5014" data-color="#5d7180" data-filter="saturate(.82) hue-rotate(6deg) brightness(.9) contrast(.94)" data-place="ПЕРЕВАЛ ГАРДЕНА / ИТАЛИЯ" data-flag="assets/images/flags/it.svg" data-flag-alt="Флаг Италии" data-coordinates="46.549° N · 11.809° E" data-name="ТУМАН ПЕРЕВАЛА" data-image="assets/images/coordinate-pass-fog.jpg" data-image-alt="Туманная хвойная долина у заснеженной горы">
+              <i style="--swatch:#5d7180"></i><span>RAL 5014<small>Туман перевала</small></span>
+            </button>
+            <button class="palette-switcher__item" type="button" aria-pressed="false" data-code="RAL 8004" data-color="#bd7451" data-filter="sepia(.08) saturate(.96) brightness(.91) contrast(.99)" data-place="ДОЛИНА МОНУМЕНТОВ / США" data-flag="assets/images/flags/us.svg" data-flag-alt="Флаг США" data-coordinates="36.9980° N · 110.0986° W" data-name="ТЕРРАКОТА ЗАКАТА" data-image="assets/images/coordinate-terracotta-sunset.jpg" data-image-alt="Долина Монументов в тёплом свете заката">
+              <i style="--swatch:#bd7451"></i><span>RAL 8004<small>Терракота заката</small></span>
+            </button>
+            <button class="palette-switcher__item" type="button" aria-pressed="false" data-code="RAL 1015" data-color="#d0bda0" data-filter="sepia(.12) saturate(.92) brightness(.94) contrast(.98)" data-place="ПУСТЫНЯ ГОБИ / МОНГОЛИЯ" data-flag="assets/images/flags/mn.svg" data-flag-alt="Флаг Монголии" data-coordinates="43.585° N · 104.410° E" data-name="ПЫЛЬНАЯ ТРОПА" data-image="assets/images/coordinate-dusty-trail.jpg" data-image-alt="Песчаные дюны в тёплом вечернем свете">
+              <i style="--swatch:#d0bda0"></i><span>RAL 1015<small>Пыльная тропа</small></span>
+            </button>
+            <button class="palette-switcher__item" type="button" aria-pressed="false" data-code="RAL 6005" data-color="#48665d" data-filter="none" data-place="ЗАПАДНЫЙ САЯН, СИБИРЬ / РОССИЯ" data-flag="assets/images/flags/ru.svg" data-flag-alt="Флаг России" data-coordinates="52.842° N · 93.245° E" data-name="МОЖЖЕВЕЛОВЫЙ ВОЗДУХ" data-image="assets/images/coordinate-juniper-air.jpg" data-image-alt="Западный Саян, Сибирь: скальный массив над хвойной тайгой">
+              <i style="--swatch:#48665d"></i><span>RAL 6005<small>Можжевеловый воздух</small></span>
+            </button>
+            <button class="palette-switcher__item" type="button" aria-pressed="false" data-code="RAL 4009" data-color="#887b9d" data-filter="none" data-place="ПАРК ГЛЕЙШЕР / США" data-flag="assets/images/flags/us.svg" data-flag-alt="Флаг США" data-coordinates="48.7596° N · 113.7870° W" data-name="ВЕРЕСКОВАЯ ДЫМКА" data-image="assets/images/coordinate-heather-mist.jpg" data-image-alt="Парк Глейшер, США: горная долина с пурпурными цветами">
+              <i style="--swatch:#887b9d"></i><span>RAL 4009<small>Вересковая дымка</small></span>
+            </button>
+            <button class="palette-switcher__item" type="button" aria-pressed="false" data-code="RAL 7047" data-color="#b4c7c8" data-filter="none" data-place="ЗЕМЛЯ ФРАНЦА-ИОСИФА / РОССИЯ" data-flag="assets/images/flags/ru.svg" data-flag-alt="Флаг России" data-coordinates="80.794° N · 47.663° E" data-name="ЛЕДНИКОВЫЙ СВЕТ" data-image="assets/images/coordinate-glacial-light.jpg" data-image-alt="Арктические льды у Земли Франца-Иосифа, Россия">
+              <i style="--swatch:#b4c7c8"></i><span>RAL 7047<small>Ледниковый свет</small></span>
+            </button>
+            <button class="palette-switcher__item" type="button" aria-pressed="false" data-code="RAL 1002" data-color="#c0a139" data-filter="none" data-place="ГЛЕНОРХИ / НОВАЯ ЗЕЛАНДИЯ" data-flag="assets/images/flags/nz.svg" data-flag-alt="Флаг Новой Зеландии" data-coordinates="44.851° S · 168.387° E" data-name="СОЛНЕЧНЫЙ БРИЗ" data-image="assets/images/coordinate-sunny-breeze.jpg" data-image-alt="Золотое поле на фоне горного пейзажа">
+              <i style="--swatch:#c0a139"></i><span>RAL 1002<small>Солнечный бриз</small></span>
+            </button>
+          </div>
+          <p class="palette-switcher__hint">Выберите координату — активный оттенок сразу меняет атмосферу изображения.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="products" id="products">
+      <header class="products__head reveal">
+        <p class="eyebrow section-kicker-reference">КОЛЛЕКЦИЯ VERTICE</p>
+        <h2>Три характера.<br /><em>Одна философия.</em></h2>
+        <p class="products__lead">Каждая формула решает свою задачу, но все они создают то самое ощущение: глубокий цвет, благородная поверхность и пространство, к которому хочется прикасаться.</p>
+      </header>
+
+      <div class="product-tabs" role="tablist" aria-label="Линейка Vertice">
+        <button type="button" class="is-active" role="tab" aria-selected="true" data-product="0">VERTICE 3.0</button>
+        <button type="button" role="tab" aria-selected="false" data-product="1">VERTICE 7.0</button>
+        <button type="button" role="tab" aria-selected="false" data-product="2">VERTICE 20.0</button>
+      </div>
+
+      <div class="product-stage" data-product-stage data-index="0">
+        <div class="product-stage__ambient" aria-hidden="true"></div>
+        <div class="product-stage__copy">
+                    <p class="eyebrow" data-product-kicker>ГЛУБОКОМАТОВАЯ</p>
+          <h3 data-product-title>VERTICE 3.0</h3>
+          <p data-product-description>Краска для стен и потолков с глубоким матовым финишем.<br />Мягко рассеивает свет и делает цвет визуально насыщеннее.</p>
+          <dl>
+            <div><dt>Финиш</dt><dd data-product-finish>Глубокоматовый</dd></div>
+            <div><dt>Применение</dt><dd data-product-use>Стены · потолки</dd></div>
+            <div><dt>Объём</dt><dd>1 л · 5 л · 10 л</dd></div>
+          </dl>
+          <a class="text-link" href="#contact">ПОЛУЧИТЬ КОНСУЛЬТАЦИЮ <svg class="ui-arrow-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+        <div class="product-stage__visual">
+          <img data-product-image src="/cases/tinterra/assets/images/vertice-3.png" alt="Краска TINT TERRA Vertice 3.0" />
+        </div>
+      </div>
+      <div class="products__marketplaces reveal">
+        <p>Краски <b>TINT TERRA</b> доступны к покупке на маркетплейсах <b>OZON</b> и <b>ЛЕМАНА ПРО</b></p>
+        <div class="marketplace-links" aria-label="Маркетплейсы">
+          <a class="marketplace-link marketplace-link--ozon" href="#contact" aria-label="Перейти к покупке на OZON">
+            <div class="marketplace-link__main">
+              <span class="marketplace-link__label">доступно на</span>
+              <img class="marketplace-link__logo marketplace-link__logo--ozon" src="/cases/tinterra/assets/images/logo-ozon.png" alt="OZON" />
+            </div>
+            <div class="marketplace-link__qr-wrap">
+              <img class="marketplace-link__qr" src="/cases/tinterra/assets/images/qr-ozon.png" alt="QR код для OZON" />
+            </div>
+          </a>
+          <a class="marketplace-link marketplace-link--lemana" href="#contact" aria-label="Перейти к покупке в Лемана Про">
+            <div class="marketplace-link__main">
+              <span class="marketplace-link__label">доступно в</span>
+              <img class="marketplace-link__logo marketplace-link__logo--lemana" src="/cases/tinterra/assets/images/logo-lemana-pro.png" alt="ЛЕМАНА ПРО" />
+            </div>
+            <div class="marketplace-link__qr-wrap">
+              <img class="marketplace-link__qr" src="/cases/tinterra/assets/images/qr-lemana.png" alt="QR код для Лемана Про" />
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="quality">
+      <header class="quality__head reveal">
+        <p class="eyebrow">КРАСИВОЕ ДОЛЖНО БЫТЬ НАДЁЖНЫМ</p>
+        <h2>Продуманная система<br />для <em>живого пространства.</em></h2>
+      </header>
+      <div class="quality__list">
+        <article class="quality-item reveal">
+          <span>01</span><h3>Благородная глубина</h3><p>Цвет выглядит по-разному утром, днём и вечером — оставаясь цельным и сложным.</p>
+        </article>
+        <article class="quality-item reveal">
+          <span>02</span><h3>Тактильная поверхность</h3><p>Матовые и деликатно-шелковистые финиши подчёркивают архитектуру, а не спорят с ней.</p>
+        </article>
+        <article class="quality-item reveal">
+          <span>03</span><h3>Продуманная система</h3><p>Стены, потолок, фасад и мебель можно собрать в одну согласованную цветовую композицию.</p>
+        </article>
+        <article class="quality-item reveal">
+          <span>04</span><h3>25 лет опыта</h3><p>Знание материалов, производства и реальных объектов — за каждым оттенком и каждой банкой.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="interiors" id="interiors">
+      <header class="interiors__head reveal">
+        <p class="eyebrow section-kicker-reference">ЦВЕТ В АРХИТЕКТУРЕ</p>
+        <h2>Пространства,<br />к которым хочется <em>прикасаться.</em></h2>
+      </header>
+      <div class="interiors__gallery">
+        <figure class="interior-card interior-card--wide reveal">
+          <img src="/cases/tinterra/assets/images/interior-green.jpg" alt="Светлая гостиная с глубокими зелёными стенами" />
+          <figcaption><span>СТЕНЫ</span><b>МОЖЖЕВЕЛОВЫЙ ВОЗДУХ</b><small>VERTICE 7.0 · RAL 6005</small></figcaption>
+        </figure>
+        <figure class="interior-card interior-card--tall reveal">
+          <img src="/cases/tinterra/assets/images/interior-dark.jpg" alt="Премиальный тёмный интерьер с выразительной стеной" />
+          <figcaption><span>МЕБЕЛЬ</span><b>ГРАФИТОВЫЙ ВЕЧЕР</b><small>VERTICE 20.0 · RAL 7024</small></figcaption>
+        </figure>
+        <figure class="interior-card interior-card--wide reveal">
+          <img src="/cases/tinterra/assets/images/interior-purple.jpg" alt="Интерьер в мягком фиолетовом оттенке" />
+          <figcaption><span>СТЕНЫ</span><b>ВЕРЕСКОВАЯ ДЫМКА</b><small>VERTICE 3.0 · RAL 4009</small></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="directions">
+      <div class="directions__head reveal">
+        <p class="eyebrow">ОДНА ПАЛИТРА · ЧЕТЫРЕ НАПРАВЛЕНИЯ</p>
+        <h2>Соберите пространство<br />как <em>единый ландшафт.</em></h2>
+      </div>
+      <div class="directions__grid">
+        <a href="#contact" class="direction-card"><span>01</span><h3>Стены</h3><p>Глубокие матовые и моющиеся покрытия для жилых и общественных интерьеров.</p><svg class="ui-arrow-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a href="#contact" class="direction-card"><span>02</span><h3>Потолки</h3><p>Ровный, спокойный финиш, который мягко работает со светом.</p><svg class="ui-arrow-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a href="#contact" class="direction-card"><span>03</span><h3>Фасады</h3><p>Стойкий цвет и защита для архитектуры в реальном климате.</p><svg class="ui-arrow-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a href="#contact" class="direction-card"><span>04</span><h3>Мебель</h3><p>Тактильные износостойкие покрытия для деталей, к которым прикасаются<br />каждый день.</p><svg class="ui-arrow-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </section>
+
+    <section class="anniversary" aria-label="25 лет TINT TERRA">
+      <div class="anniversary__photo parallax-layer" data-parallax="0.05"><img src="/cases/tinterra/assets/images/journey-peak.jpg" alt="Путешественник в горах" /></div>
+      <div class="anniversary__shade"></div>
+      <div class="anniversary__copy reveal">
+        <p class="eyebrow">2001—2026</p>
+        <h2><span>25</span> лет<br />в поиске<br /><em>точного цвета.</em></h2>
+        <p>Мы продолжаем путешествовать, наблюдать и собирать впечатления — чтобы у каждого пространства появился собственный характер.</p>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact__top reveal">
+        <p class="eyebrow">TINT TERRA · PREMIUM PAINTS</p>
+        <h2>Найдём цвет,<br />который будет <em>вашим.</em></h2>
+      </div>
+      <div class="contact__actions reveal">
+        <button class="contact-button" type="button" data-project-modal-open><span>ОБСУДИТЬ ПРОЕКТ</span><svg class="ui-arrow-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <a class="contact-button contact-button--outline" href="tel:+73513071484"><span>8 (351) 307-14-84</span><svg class="ui-arrow-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <footer class="footer">
+        <div class="footer__brand">
+          <button class="footer__brand-logo" type="button" data-scroll-top aria-label="Вернуться к первому экрану">
+            <img src="/cases/tinterra/assets/images/tint-terra-logo.svg" alt="TINT TERRA" />
+          </button>
+          <p>Премиальные краски для интерьеров, фасадов, потолков и мебели. Цвета, вдохновлённые природой и путешествиями.</p>
+        </div>
+
+        <div class="footer__contacts" aria-label="Контакты">
+          <p class="footer__label">КОНТАКТЫ</p>
+          <a href="tel:+73513071484">8 (351) 307-14-84</a>
+          <a href="mailto:tintterra@mail.ru">tintterra@mail.ru</a>
+          <address>ул. Октябрьская, 37,<br />Озёрск, Челябинская обл., 456780</address>
+        </div>
+
+        <div class="footer__navigation">
+          <div class="footer__nav-row">
+            <div class="footer__links">
+              <a href="#products">Каталог</a><a href="#story">О бренде</a><a href="#coordinates">Палитра</a><a href="#interiors">Проекты</a>
+            </div>
+            <button class="footer__to-top" type="button" data-scroll-top aria-label="Вернуться в начало страницы"><span>↑</span></button>
+          </div>
+          <button class="footer__partner" type="button" data-partner-modal-open><span>СТАТЬ ПАРТНЁРОМ</span><svg class="ui-arrow-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+
+        <div class="footer__socials" aria-label="Социальные сети">
+          <a class="social-button" href="#" aria-label="VK"><img class="social-button__image social-button__image--vk" src="/cases/tinterra/assets/images/social-vk.png" alt="" aria-hidden="true" /></a>
+          <a class="social-button" href="#" aria-label="Telegram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 4.1 3.8 10.5c-1.1.4-1.1 1.1-.2 1.4l4.3 1.3 1.7 5.2c.2.6.1.8.7.8.4 0 .6-.2.8-.4l2.1-2 4.4 3.2c.8.4 1.4.2 1.6-.8l2.8-13.4c.3-1.2-.5-1.8-1.6-1.7Zm-10 8.7 7.7-4.9c.4-.3.8-.1.5.2l-6.4 5.8-.3 3.2-1.5-4.3Z"/></svg>
+          </a>
+          <a class="social-button" href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="17.3" cy="6.8" r="1" class="social-button__dot"/></svg>
+          </a>
+          <a class="social-button" href="#" aria-label="MAX"><img class="social-button__image social-button__image--max" src="/cases/tinterra/assets/images/social-max.png" alt="" aria-hidden="true" /></a>
+        </div>
+
+        <div class="footer__meta">
+          <span>ИНН 7422025711 · ООО «ФИНИНТЕРКОМ»</span>
+          <a href="#privacy">Политика конфиденциальности</a>
+          <span>Все права защищены 2026</span>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+
+  <div class="project-modal" data-project-modal aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
+    <button class="project-modal__backdrop" type="button" data-project-modal-close aria-label="Закрыть форму"></button>
+    <div class="project-modal__panel" role="document">
+      <button class="project-modal__close" type="button" data-project-modal-close aria-label="Закрыть форму"><span></span><span></span></button>
+      <p class="eyebrow">ОБСУДИТЬ ПРОЕКТ</p>
+      <h2 id="project-modal-title">Мы с вами свяжемся</h2>
+      <form class="project-form" data-project-form novalidate>
+        <label class="project-form__field">
+          <span>Ваше имя</span>
+          <input type="text" name="name" autocomplete="name" placeholder="Как к вам обращаться" required />
+        </label>
+        <label class="project-form__field">
+          <span>Телефон или e-mail</span>
+          <input type="text" name="contact" autocomplete="email" placeholder="Телефон или e-mail" required />
+        </label>
+        <button class="project-form__submit" type="submit"><span>ОТПРАВИТЬ ЗАЯВКУ</span><svg class="ui-arrow-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <p class="project-form__privacy">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+        <p class="project-form__status" data-project-form-status aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+
+  <div class="project-modal partner-modal" data-partner-modal aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="partner-modal-title">
+    <button class="project-modal__backdrop" type="button" data-partner-modal-close aria-label="Закрыть форму"></button>
+    <div class="project-modal__panel" role="document">
+      <button class="project-modal__close" type="button" data-partner-modal-close aria-label="Закрыть форму"><span></span><span></span></button>
+      <p class="eyebrow">ПАРТНЁРСТВО С TINT TERRA</p>
+      <h2 id="partner-modal-title">Давайте работать вместе</h2>
+      <form class="project-form" data-partner-form novalidate>
+        <label class="project-form__field">
+          <span>Ваше имя</span>
+          <input type="text" name="name" autocomplete="name" placeholder="Как к вам обращаться" required />
+        </label>
+        <label class="project-form__field">
+          <span>Компания</span>
+          <input type="text" name="company" autocomplete="organization" placeholder="Название компании" required />
+        </label>
+        <label class="project-form__field">
+          <span>Телефон или e-mail</span>
+          <input type="text" name="contact" autocomplete="email" placeholder="Контакт для связи" required />
+        </label>
+        <button class="project-form__submit" type="submit"><span>ОТПРАВИТЬ ЗАЯВКУ</span><svg class="ui-arrow-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <p class="project-form__privacy">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+        <p class="project-form__status" data-partner-form-status aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="/cases/tinterra/assets/js/main.js"></script>
+</body>
+</html>

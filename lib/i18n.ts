@@ -59,8 +59,9 @@ export const translations = {
     projects: {
       label: "Work",
       slots: "slots",
-      heading: "Selected work, landing here soon.",
+      heading: "Selected work.",
       comingSoon: "Coming soon",
+      openCase: "Open site",
       names: {
         website: "Website",
         webApp: "Web app",
@@ -105,8 +106,9 @@ export const translations = {
     projects: {
       label: "Работы",
       slots: "слотов",
-      heading: "Избранные работы скоро появятся здесь.",
+      heading: "Избранные работы.",
       comingSoon: "Скоро",
+      openCase: "Открыть сайт",
       names: {
         website: "Сайт",
         webApp: "Веб-приложение",
