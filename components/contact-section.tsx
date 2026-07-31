@@ -3,9 +3,9 @@
 import { useLanguage } from "@/components/language-provider"
 
 const channels = [
-  { label: "Telegram", value: "@coreform", href: "#" },
-  { label: "Email", value: "hello@coreform.dev", href: "#" },
-  { label: "GitHub", value: "coreform", href: "#" },
+  { label: "Telegram", value: "@coreformdev", href: "https://t.me/coreformdev", external: true },
+  { label: "Email", value: "coreformdev@proton.me", href: "mailto:coreformdev@proton.me", external: false },
+  { label: "GitHub", value: "coreformdev", href: "https://github.com/coreformdev", external: true },
 ]
 
 export function ContactSection() {
@@ -25,6 +25,8 @@ export function ContactSection() {
             <a
               key={channel.label}
               href={channel.href}
+              target={channel.external ? "_blank" : undefined}
+              rel={channel.external ? "noopener noreferrer" : undefined}
               className="group flex items-center justify-between py-6 transition-colors hover:text-foreground"
             >
               <span className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
