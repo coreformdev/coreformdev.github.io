@@ -7,7 +7,7 @@ import type { Dictionary } from "@/lib/i18n"
 
 const projects = [
   { index: "01", name: "TINT TERRA", tags: ["Vite", "JS", "Web"], href: "/cases/tinterra/" },
-  { index: "02", nameKey: "webApp", tags: ["React", "App"] },
+  { index: "02", name: "flowdesk", tags: ["React", "TS", "Web"], href: "/cases/flowdesk/" },
   { index: "03", nameKey: "telegramBot", tags: ["Telegram", "Bot"] },
   { index: "04", nameKey: "telegramMiniApp", tags: ["Mini App", "TS"] },
   { index: "05", nameKey: "desktopProgram", tags: ["Program", "Tooling"] },
