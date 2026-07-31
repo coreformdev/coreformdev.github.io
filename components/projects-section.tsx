@@ -3,15 +3,20 @@
 import { useRef } from "react"
 import { PixelCanvas, type PixelCanvasHandle } from "@/components/pixel-canvas"
 import { useLanguage } from "@/components/language-provider"
+import type { Dictionary } from "@/lib/i18n"
 
 const projects = [
-  { index: "01", name: "Website", tags: ["Next.js", "Web"] },
-  { index: "02", name: "Web app", tags: ["React", "App"] },
-  { index: "03", name: "Telegram bot", tags: ["Telegram", "Bot"] },
-  { index: "04", name: "Telegram mini app", tags: ["Mini App", "TS"] },
-  { index: "05", name: "Desktop program", tags: ["Program", "Tooling"] },
-  { index: "06", name: "Automation", tags: ["Automation", "API"] },
-]
+  { index: "01", nameKey: "website", tags: ["Next.js", "Web"] },
+  { index: "02", nameKey: "webApp", tags: ["React", "App"] },
+  { index: "03", nameKey: "telegramBot", tags: ["Telegram", "Bot"] },
+  { index: "04", nameKey: "telegramMiniApp", tags: ["Mini App", "TS"] },
+  { index: "05", nameKey: "desktopProgram", tags: ["Program", "Tooling"] },
+  { index: "06", nameKey: "automation", tags: ["Automation", "API"] },
+] as const satisfies ReadonlyArray<{
+  index: string
+  nameKey: keyof Dictionary["projects"]["names"]
+  tags: string[]
+}>
 
 function ProjectRow({
   index,
@@ -79,7 +84,7 @@ export function ProjectsSection() {
     <section id="projects" className="border-t border-border">
       <div className="mx-auto max-w-6xl px-6 py-24 md:px-10 md:py-36">
         <div className="flex items-baseline justify-between">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">Work</p>
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">{t.projects.label}</p>
           <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
             {projects.length} {t.projects.slots}
           </p>
@@ -91,7 +96,13 @@ export function ProjectsSection() {
 
         <div className="mt-16 border-t border-border">
           {projects.map((project) => (
-            <ProjectRow key={project.index} {...project} comingSoon={t.projects.comingSoon} />
+            <ProjectRow
+              key={project.index}
+              index={project.index}
+              name={t.projects.names[project.nameKey]}
+              tags={project.tags}
+              comingSoon={t.projects.comingSoon}
+            />
           ))}
         </div>
       </div>

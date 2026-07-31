@@ -20,7 +20,7 @@ export function HeroSection() {
       {/* Top meta row */}
       <div className="fade-up relative flex items-start justify-between font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
         <span>{t.hero.independent}</span>
-        <span className="hidden sm:block">Est. 2024</span>
+        <span className="hidden sm:block">{t.hero.established}</span>
         <span>{t.hero.available}</span>
       </div>
 
@@ -36,7 +36,7 @@ export function HeroSection() {
           className="fade-up flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground"
           style={{ animationDelay: "0.2s" }}
         >
-          <span>Scroll</span>
+          <span>{t.hero.scroll}</span>
           <span className="cursor-blink">↓</span>
         </div>
       </div>

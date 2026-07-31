@@ -14,7 +14,7 @@ export function ContactSection() {
   return (
     <section id="contact" className="border-t border-border">
       <div className="mx-auto max-w-6xl px-6 py-24 md:px-10 md:py-36">
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">Contact</p>
+        <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">{t.contact.label}</p>
 
         <h2 className="mt-12 max-w-3xl text-balance text-4xl font-medium leading-[1.05] tracking-tight md:text-7xl">
           {t.contact.heading}
@@ -44,7 +44,7 @@ export function ContactSection() {
         </div>
 
         <div className="mt-20 flex flex-col gap-2 font-mono text-xs uppercase tracking-[0.15em] text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
-          <span>© 2026 coreform</span>
+          <span>{t.contact.footerLeft}</span>
           <span>{t.contact.footerRight}</span>
         </div>
       </div>

@@ -1,3 +1,7 @@
+"use client"
+
+import { useLanguage } from "@/components/language-provider"
+
 const stack = [
   "TypeScript",
   "React / Next.js",
@@ -10,10 +14,12 @@ const stack = [
 ]
 
 export function StackSection() {
+  const { t } = useLanguage()
+
   return (
     <section id="stack" className="border-t border-border">
       <div className="mx-auto max-w-6xl px-6 py-24 md:px-10 md:py-36">
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">Stack</p>
+        <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">{t.stack.label}</p>
 
         <div className="mt-12 flex flex-wrap gap-x-3 gap-y-5">
           {stack.map((item, i) => (
